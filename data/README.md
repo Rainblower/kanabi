@@ -2,11 +2,11 @@
 
 Данные, которые приложение Kanabi производит из KANJIDIC2, JMdict и KanjiVG. Лицензии
 этих источников (CC BY-SA) требуют публиковать производные данные на тех же условиях —
-здесь они и лежат. Собственные слова, фразы, переводы и озвучка приложения сюда не входят.
+здесь они и лежат. Собственные русские переводы, фразы и озвучка приложения сюда не входят.
 
 Data the Kanabi app derives from KANJIDIC2, JMdict and KanjiVG. Their licenses
 (CC BY-SA) require derived data to be shared alike, so it is published here. The app’s
-own words, sentences, translations and audio are not part of it.
+own Russian translations, sentences and audio are not part of it.
 
 | Файл / File | Источник / Source | Лицензия / License | Записей / Records |
 |---|---|---|---|
@@ -14,6 +14,8 @@ own words, sentences, translations and audio are not part of it.
 | [`kanjidic2/course-kanji.json`](kanjidic2/course-kanji.json) | KANJIDIC2 | CC BY-SA 4.0 | 495 |
 | [`jmdict/kanji-examples.json`](jmdict/kanji-examples.json) | JMdict | CC BY-SA 4.0 | 1707 |
 | [`jmdict/course-words.json`](jmdict/course-words.json) | JMdict | CC BY-SA 4.0 | 900 |
+| [`jmdict/words.json`](jmdict/words.json) | JMdict | CC BY-SA 4.0 | 524 |
+| [`jmdict/conj-words.json`](jmdict/conj-words.json) | JMdict | CC BY-SA 4.0 | 181 |
 | [`kanjivg/kanji-strokes.json`](kanjivg/kanji-strokes.json) | KanjiVG | CC BY-SA 3.0 | 1021 |
 
 Авторство, лицензия и изменения — в `LICENSE.txt` каждого каталога; версия данных — в

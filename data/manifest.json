@@ -1,5 +1,5 @@
 {
-  "content_version": "717e870f9e70fa3d",
+  "content_version": "9b768bd519e2bf60",
   "kanjivg_version": "r20260714",
   "files": [
     {
@@ -25,6 +25,18 @@
       "source": "JMdict",
       "license": "CC BY-SA 4.0",
       "records": 900
+    },
+    {
+      "path": "jmdict/words.json",
+      "source": "JMdict",
+      "license": "CC BY-SA 4.0",
+      "records": 524
+    },
+    {
+      "path": "jmdict/conj-words.json",
+      "source": "JMdict",
+      "license": "CC BY-SA 4.0",
+      "records": 181
     },
     {
       "path": "kanjivg/kanji-strokes.json",

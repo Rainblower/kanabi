@@ -9,8 +9,8 @@ https://creativecommons.org/licenses/by-sa/4.0/
 Условия EDRDG / EDRDG licence: https://www.edrdg.org/edrdg/licence.html
 
 Изменения / Changes:
-Отобраны слова-примеры к кандзи и слова курса, разбивка чтений по знакам (ruby) — по JmdictFurigana, переводы сокращены и отредактированы.
-Selected example words for kanji and course words, per-kanji reading split (ruby) from JmdictFurigana, glosses shortened and edited.
+Отобраны слова-примеры к кандзи, слова курса, «Слов» и тренажёра форм, разбивка чтений по знакам (ruby) — по JmdictFurigana, английские переводы сокращены и отредактированы.
+Selected example words for kanji and words of the course, the phrasebook and the conjugation drill; per-kanji reading split (ruby) from JmdictFurigana; English glosses shortened and edited.
 
 Эти файлы распространяются на тех же условиях.
 These files are distributed under the same license.
