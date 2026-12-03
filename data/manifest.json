@@ -1,0 +1,59 @@
+{
+  "content_version": "717e870f9e70fa3d",
+  "kanjivg_version": "r20260714",
+  "files": [
+    {
+      "path": "kanjidic2/kanji.json",
+      "source": "KANJIDIC2",
+      "license": "CC BY-SA 4.0",
+      "records": 1021
+    },
+    {
+      "path": "kanjidic2/course-kanji.json",
+      "source": "KANJIDIC2",
+      "license": "CC BY-SA 4.0",
+      "records": 495
+    },
+    {
+      "path": "jmdict/kanji-examples.json",
+      "source": "JMdict",
+      "license": "CC BY-SA 4.0",
+      "records": 1707
+    },
+    {
+      "path": "jmdict/course-words.json",
+      "source": "JMdict",
+      "license": "CC BY-SA 4.0",
+      "records": 900
+    },
+    {
+      "path": "kanjivg/kanji-strokes.json",
+      "source": "KanjiVG",
+      "license": "CC BY-SA 3.0",
+      "records": 1021
+    }
+  ],
+  "sources": [
+    {
+      "source": "JMdict",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project",
+      "credit": "JMdict © Electronic Dictionary Research and Development Group"
+    },
+    {
+      "source": "KANJIDIC2",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "url": "https://www.edrdg.org/wiki/index.php/KANJIDIC_Project",
+      "credit": "KANJIDIC2 © Electronic Dictionary Research and Development Group"
+    },
+    {
+      "source": "KanjiVG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "url": "https://kanjivg.tagaini.net",
+      "credit": "KanjiVG © Ulrich Apel"
+    }
+  ]
+}

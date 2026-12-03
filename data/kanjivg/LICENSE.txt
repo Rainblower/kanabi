@@ -1,0 +1,15 @@
+Производные данные KanjiVG из приложения Kanabi.
+Data derived from KanjiVG for the Kanabi app.
+
+KanjiVG © Ulrich Apel
+https://kanjivg.tagaini.net
+
+Лицензия / License: Creative Commons Attribution-ShareAlike (CC BY-SA 3.0)
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Изменения / Changes:
+Из каждого SVG оставлены только контуры черт в порядке написания и позиции их номеров, переложенные в JSON.
+Only stroke paths in writing order and stroke-number positions kept from each SVG, converted to JSON.
+
+Эти файлы распространяются на тех же условиях.
+These files are distributed under the same license.

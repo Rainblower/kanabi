@@ -1,0 +1,9 @@
+# Сайт приложения на GitHub Pages (docs/android-play.md#сайт): политика конфиденциальности и
+# выгрузка данных CC BY-SA. Исходник — site/ в репозитории kartochkidesu; публикуется
+# собранный build/site (npm run site:build) в репозиторий github.com/Rainblower/kanabi.
+title: Kanabi
+description: Japanese kana and kanji trainer for Android
+lang: ru
+baseurl: /kanabi
+url: https://rainblower.github.io
+theme: minima

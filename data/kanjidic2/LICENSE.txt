@@ -1,0 +1,16 @@
+Производные данные KANJIDIC2 из приложения Kanabi.
+Data derived from KANJIDIC2 for the Kanabi app.
+
+KANJIDIC2 © Electronic Dictionary Research and Development Group
+https://www.edrdg.org/wiki/index.php/KANJIDIC_Project
+
+Лицензия / License: Creative Commons Attribution-ShareAlike (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+Условия EDRDG / EDRDG licence: https://www.edrdg.org/edrdg/licence.html
+
+Изменения / Changes:
+Отобраны знаки приложения (первая тысяча по частотности и знаки курса), чтения переложены в JSON, русские значения написаны и отредактированы вручную; у знаков курса выделены чтения урока (learn) и остальные (also).
+Selected the app’s kanji (top 1000 by frequency plus course kanji), readings converted to JSON, Russian meanings written and edited by hand; course kanji split into the lesson’s readings (learn) and others (also).
+
+Эти файлы распространяются на тех же условиях.
+These files are distributed under the same license.
